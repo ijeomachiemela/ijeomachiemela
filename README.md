@@ -24,6 +24,15 @@ The project pages are professional case studies, not open-source releases of ori
 
 [Conversation Quality Evaluation](demos/conversation-eval/README.md) is a new, AI-assisted Python portfolio project with a command-line evaluation harness, six synthetic scenarios, eight automated tests and a sample JSON report. It demonstrates deterministic acceptance checks for conversational AI. It is not the original EdgeBot implementation or its research results.
 
+## Responsible AI governance and AI literacy
+
+| Portfolio area | Focus | Contribution |
+|---|---|---|
+| [Responsible AI for Health Equity](projects/health-ai-policy.md) | Healthcare AI policy design | Co-developed a fellowship policy blueprint addressing interoperability, privacy, clinical oversight, equitable access and algorithmic bias |
+| [AI literacy and capacity building](projects/ai-literacy.md) | Practical AI education | Trained 16 African nonprofit organisations, led a multilingual community AI literacy pilot and supported government AI training and automation education |
+
+These public case studies summarise my contributions; original group and client materials remain private.
+
 ## Technical interests and skills
 
 - Python and applied machine learning
@@ -31,6 +40,8 @@ The project pages are professional case studies, not open-source releases of ori
 - AI-assisted automation and API integrations
 - Retrieval-augmented generation (RAG) and AI evaluation
 - Human-in-the-loop design, accessibility and responsible AI
+- AI literacy, curriculum design and facilitation
+- AI governance and healthcare policy design
 
 ## Professional background
 
