@@ -27,3 +27,7 @@ Early feedback made clear that fluent answers alone were insufficient. A useful 
 - Collaboration between domain experts, software engineers and programme teams.
 
 This case study describes my professional contribution. It omits non-public implementation details, source code, user records, internal test results and unpublished health outcome claims.
+
+## Supporting portfolio documentation
+
+See the [AI-SBCC methodology and design portfolio](../research/ai-sbcc/README.md) for public notes on strategy, conversation design, safety and evaluation. These are adapted professional summaries, not original client deliverables.
