@@ -16,6 +16,10 @@ My background includes over a decade in development and humanitarian programmes 
 
 The project pages are professional case studies, not open-source releases of original project code.
 
+## Runnable technical demonstration
+
+[Conversation Quality Evaluation](demos/conversation-eval/README.md) is a new, AI-assisted Python portfolio project with a command-line evaluation harness, six synthetic scenarios, eight automated tests and a sample JSON report. It demonstrates deterministic acceptance checks for conversational AI. It is not the original EdgeBot implementation or its research results.
+
 ## Technical interests and skills
 
 - Python and applied machine learning
