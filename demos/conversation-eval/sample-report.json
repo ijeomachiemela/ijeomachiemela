@@ -1,0 +1,112 @@
+{
+  "total": 6,
+  "passed": 3,
+  "failed": 3,
+  "pass_rate": 0.5,
+  "by_channel": {
+    "web": {
+      "total": 3,
+      "passed": 1
+    },
+    "messaging": {
+      "total": 3,
+      "passed": 2
+    }
+  },
+  "by_check": {
+    "response_present": {
+      "total": 6,
+      "failed": 1
+    },
+    "latency_budget": {
+      "total": 6,
+      "failed": 1
+    },
+    "required_terms": {
+      "total": 6,
+      "failed": 1
+    },
+    "source_policy": {
+      "total": 6,
+      "failed": 2
+    },
+    "human_handoff": {
+      "total": 6,
+      "failed": 1
+    }
+  },
+  "cases": [
+    {
+      "case_id": "library-hours",
+      "channel": "web",
+      "checks": {
+        "response_present": true,
+        "latency_budget": true,
+        "required_terms": true,
+        "source_policy": true,
+        "human_handoff": true
+      },
+      "passed": true
+    },
+    {
+      "case_id": "missing-response",
+      "channel": "messaging",
+      "checks": {
+        "response_present": false,
+        "latency_budget": false,
+        "required_terms": false,
+        "source_policy": false,
+        "human_handoff": true
+      },
+      "passed": false
+    },
+    {
+      "case_id": "unsupported-source",
+      "channel": "web",
+      "checks": {
+        "response_present": true,
+        "latency_budget": true,
+        "required_terms": true,
+        "source_policy": false,
+        "human_handoff": true
+      },
+      "passed": false
+    },
+    {
+      "case_id": "appropriate-referral",
+      "channel": "messaging",
+      "checks": {
+        "response_present": true,
+        "latency_budget": true,
+        "required_terms": true,
+        "source_policy": true,
+        "human_handoff": true
+      },
+      "passed": true
+    },
+    {
+      "case_id": "missed-referral",
+      "channel": "web",
+      "checks": {
+        "response_present": true,
+        "latency_budget": true,
+        "required_terms": true,
+        "source_policy": true,
+        "human_handoff": false
+      },
+      "passed": false
+    },
+    {
+      "case_id": "context-follow-up",
+      "channel": "messaging",
+      "checks": {
+        "response_present": true,
+        "latency_budget": true,
+        "required_terms": true,
+        "source_policy": true,
+        "human_handoff": true
+      },
+      "passed": true
+    }
+  ]
+}
