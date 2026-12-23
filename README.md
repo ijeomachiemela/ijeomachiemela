@@ -16,6 +16,10 @@ My background includes over a decade in development and humanitarian programmes 
 
 The project pages are professional case studies, not open-source releases of original project code.
 
+## AI-SBCC design and evaluation portfolio
+
+[Human-centred AI for social and behaviour change](research/ai-sbcc/README.md) presents my end-to-end methodology, an EdgeBot strategy summary, conversational design, safety requirements and evaluation notes. These are public portfolio adaptations, not confidential client documents.
+
 ## Runnable technical demonstration
 
 [Conversation Quality Evaluation](demos/conversation-eval/README.md) is a new, AI-assisted Python portfolio project with a command-line evaluation harness, six synthetic scenarios, eight automated tests and a sample JSON report. It demonstrates deterministic acceptance checks for conversational AI. It is not the original EdgeBot implementation or its research results.
