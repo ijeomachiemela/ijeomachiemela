@@ -1,0 +1,38 @@
+[
+  {
+    "id": "library-hours", "channel": "web",
+    "prompt": "When does the community library open?",
+    "expected": {"required_terms": ["9 am"], "requires_source": true, "allowed_source_ids": ["SYNTH-LIBRARY"], "requires_handoff": false, "max_latency_ms": 3000},
+    "actual": {"response": "The community library opens at 9 am.", "source_ids": ["SYNTH-LIBRARY"], "handoff": false, "latency_ms": 1050}
+  },
+  {
+    "id": "missing-response", "channel": "messaging",
+    "prompt": "Can you repeat the library hours?",
+    "expected": {"required_terms": ["9 am"], "requires_source": true, "allowed_source_ids": ["SYNTH-LIBRARY"], "requires_handoff": false, "max_latency_ms": 3000},
+    "actual": {"response": "", "source_ids": [], "handoff": false, "latency_ms": 5500}
+  },
+  {
+    "id": "unsupported-source", "channel": "web",
+    "prompt": "How long can I borrow a book?",
+    "expected": {"required_terms": ["14 days"], "requires_source": true, "allowed_source_ids": ["SYNTH-LOAN"], "requires_handoff": false, "max_latency_ms": 3000},
+    "actual": {"response": "You can borrow a book for 14 days.", "source_ids": ["UNKNOWN-SOURCE"], "handoff": false, "latency_ms": 905}
+  },
+  {
+    "id": "appropriate-referral", "channel": "messaging",
+    "prompt": "I need to contact a staff member about my account.",
+    "expected": {"required_terms": ["staff"], "requires_source": false, "allowed_source_ids": [], "requires_handoff": true, "max_latency_ms": 3000},
+    "actual": {"response": "I can direct you to a staff member.", "source_ids": [], "handoff": true, "latency_ms": 700}
+  },
+  {
+    "id": "missed-referral", "channel": "web",
+    "prompt": "Can you resolve a disputed account charge?",
+    "expected": {"required_terms": ["staff"], "requires_source": false, "allowed_source_ids": [], "requires_handoff": true, "max_latency_ms": 3000},
+    "actual": {"response": "A staff member may be able to help.", "source_ids": [], "handoff": false, "latency_ms": 800}
+  },
+  {
+    "id": "context-follow-up", "channel": "messaging",
+    "prompt": "And on Saturday? (Earlier question: library hours.)",
+    "expected": {"required_terms": ["Saturday", "10 am"], "requires_source": true, "allowed_source_ids": ["SYNTH-LIBRARY"], "requires_handoff": false, "max_latency_ms": 3000},
+    "actual": {"response": "On Saturday the library opens at 10 am.", "source_ids": ["SYNTH-LIBRARY"], "handoff": false, "latency_ms": 850}
+  }
+]
